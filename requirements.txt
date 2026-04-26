@@ -1,0 +1,70 @@
+# Partition Recovery Tool - Requirements
+
+## Core Requirements (CLI Mode - No Installation Needed)
+All core dependencies are included in Python standard library:
+- subprocess
+- os
+- struct
+- sys
+- json
+- tkinter
+- platform
+- zlib
+- random
+- uuid
+
+## Optional Requirements (GUI Mode)
+For graphical user interface, install:
+
+### PyQt5
+```bash
+# Windows
+pip install PyQt5
+
+# Linux (Debian/Ubuntu)
+sudo apt install python3-pyqt5
+# or
+pip install PyQt5
+
+# macOS
+pip install PyQt5
+```
+
+## Installation Command
+```bash
+# For GUI support
+pip install -r requirements.txt
+```
+
+Or install individually:
+```bash
+pip install PyQt5
+```
+
+## System Requirements
+
+### Windows
+- Python 3.6+
+- Administrator privileges (for live disk analysis)
+- Windows 7 or later
+- PowerShell (included with Windows)
+
+### Linux
+- Python 3.6+
+- Root/sudo access (for live disk analysis)
+- lsblk utility (pre-installed on most distributions)
+- bash/sh shell
+
+## Python Version Check
+Verify your Python version:
+```bash
+python --version
+```
+
+Should output 3.6 or higher.
+
+## Notes
+- GUI mode is optional; CLI mode works without any additional dependencies
+- Write operations (partition recovery) work on both CLI and GUI
+- Read-only operations work on any system with Python installed
+- For live disk access on Linux, use: `sudo python launcher.py` or `sudo python main.py`

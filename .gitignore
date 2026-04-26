@@ -1,0 +1,34 @@
+@"
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+recovery_log_*.json
+*.log
+
+# Test files
+Image.E01
+gui_old.py
+
+# OS
+.DS_Store
+Thumbs.db
+"@ | Out-File -Encoding UTF8 ".gitignore"
